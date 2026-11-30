@@ -1,3 +1,13 @@
+
+///////
+ATUALIZAÇÃO: 29-11-2026
+comando Limpo, agora pode gerar PDF, escolher diretorio e etc..
+
+- mudança na forma como o menu é carregado
+comando Fixlisp, agora corrige erros de menu e lisp.
+- nova forma de atualizar,
+agora vc pode baixar o update.zip e usar o programa para carregar o zip!
+
 ///////
 ATUALIZAÇÃO: 23-11-2026
 
