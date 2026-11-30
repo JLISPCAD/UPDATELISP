@@ -1,7 +1,8 @@
 
 ///////
 ATUALIZAÇÃO: 29-11-2026
-comando Limpo, agora pode gerar PDF, escolher diretorio e etc..
+- Limpo, agora pode gerar PDF, escolher diretorio e etc..
+- comando gerar PDF, uma nova forma de plotar automatica!
 
 - mudança na forma como o menu é carregado
 comando Fixlisp, agora corrige erros de menu e lisp.
